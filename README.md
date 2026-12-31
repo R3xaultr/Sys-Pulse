@@ -1,4 +1,4 @@
-# SysPulse
+# Sys Pulse
 
 Bilgisayarda arka planda çalışan uygulamaların hangi dışarıdaki IP adreslerine ve portlara aktif bağlantı kurduğunu listeleyen Python CLI aracı.
 
